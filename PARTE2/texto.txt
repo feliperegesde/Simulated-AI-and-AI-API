@@ -1,0 +1,11 @@
+Os dois códigos da Parte 2 implementam versões aprimoradas de um assistente interno corporativo da 1BMG, 
+projetado para auxiliar novos funcionários a localizar informações, sistemas e contatos internos. O primeiro script é uma versão baseada 
+em regras e arquivos locais, funcionando a partir de uma base de conhecimento em .txt. Ele lê perguntas e respostas pré-cadastradas, 
+identifica correspondências e retorna respostas diretas. O assistente permite adicionar novos conhecimentos de forma interativa, 
+atualizando o arquivo e recarregando a base automaticamente. Além disso, todas as interações são registradas em um arquivo historico.json, 
+garantindo rastreabilidade e aprendizado contínuo. O segundo é uma evolução com Inteligência Artificial, usando Gemini 2.5 Pro do Google 
+via API(tive problemas com a chave da OPENAI e não tinha conhecimento suficiente para o CrewAI ). Ele utiliza o framework LangChain e um 
+PromptTemplate que insere o conteúdo da base de conhecimento no contexto da IA. Assim, o assistente é capaz de entender perguntas mais 
+complexas e formular respostas contextualizadas.O histórico também é salvo, e o usuário pode ampliar a base dinamicamente.Em conjunto, os 
+códigos demonstram uma progressão do assistente, da automação lógica simples para uma solução híbrida com IA generativa, modular, 
+expansível e alinhada ao uso corporativo.

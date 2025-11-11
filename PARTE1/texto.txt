@@ -1,0 +1,11 @@
+O código implementa um assistente corporativo capaz de gerar um relatório diário automatizado de tarefas utilizando a API de IA do Google 
+Gemini e uma implementação logica. Primeiramente, o programa busca eventos armazenados em um arquivo eventos.json, permitindo ao usuário adicionar novas tarefas com 
+título e horário. Essas informações são salvas e carregadas dinamicamente. Em seguida, é criado um resumo textual das atividades, 
+listando cada compromisso do dia e armazenados no JSON como a simulaão do email. A aplicação conta com duas formas de gerar insights 
+sobre a agenda: uma função simulada, que fornece mensagens predefinidas conforme a quantidade de tarefas, e outra que utiliza 
+o modelo “gemini-2.5-flash” para criar um insight personalizado e motivacional com base nos eventos registrados. 
+Caso a IA não esteja disponível, o programa mantém sua funcionalidade com o modo simulado.
+Por fim, todos os resultados (data, resumo, insights e número total de eventos) são armazenados em relatorio_diario.json, 
+garantindo persistência e rastreabilidade das informações. A lógica geral é estruturada de forma modular e clara, separando 
+leitura de dados, geração de conteúdo e gravação de relatórios, o que facilita a manutenção, reuso e integração com outros 
+sistemas.

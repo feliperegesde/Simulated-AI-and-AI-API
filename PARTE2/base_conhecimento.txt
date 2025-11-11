@@ -1,0 +1,22 @@
+sistema de ponto: Você pode acessar o sistema de ponto em https://ponto.empresa.com.br usando seu login corporativo.
+férias: O responsável por férias é o setor de Recursos Humanos. Envie e-mail para rh@empresa.com.br.
+documentos internos: Os documentos ficam na pasta compartilhada da intranet, na aba "Documentos Corporativos".
+benefícios: Para dúvidas sobre benefícios, entre em contato com beneficios@empresa.com.br.
+suporte técnico: Caso precise de ajuda técnica, abra um chamado no sistema https://suporte.empresa.com.br.
+telefone: O telefone padrão da empresa é 85998224345. Você pode ligar diretamente ou discar o ramal do setor desejado.
+e-mail institucional: Seu e-mail institucional segue o formato nome.sobrenome@empresa.com.br. Caso precise de acesso, entre em contato com o suporte técnico.
+horário de expediente: O horário padrão é das 9h às 18h, com 1 hora de almoço. Horários diferenciados devem ser acordados com o gestor.
+reembolso: Para solicitar reembolso, preencha o formulário no portal interno, aba “Financeiro > Reembolsos”, e anexe o comprovante.
+cartão de ponto: Se o cartão de ponto não estiver batendo corretamente, envie um e-mail para ponto@empresa.com.br com a descrição do problema.
+segurança da informação: Nunca compartilhe sua senha corporativa. Em caso de suspeita de invasão, altere sua senha e avise o suporte imediatamente.
+treinamentos: Todos os treinamentos obrigatórios estão disponíveis na plataforma https://treinamentos.empresa.com.br.
+gestor direto: Para dúvidas sobre atividades e feedbacks, consulte seu gestor direto ou verifique o organograma no portal interno.
+uniforme: Solicitações de uniforme devem ser feitas no setor de Patrimônio, pelo e-mail patrimonio@empresa.com.br.
+estacionamento: Colaboradores podem solicitar vaga no estacionamento pelo sistema interno, aba “Serviços Gerais”.
+vale-transporte: Para alterar informações de vale-transporte, entre em contato com beneficios@empresa.com.br.
+vale-refeição: O cartão de vale-refeição é recarregado automaticamente no primeiro dia útil do mês.
+equipamentos: Em caso de troca ou problema com equipamentos (notebook, headset, etc.), abra chamado no suporte técnico.
+eventos internos: Informações sobre eventos e campanhas internas ficam disponíveis no canal #comunicados no Teams.
+salário: Informações sobre o salário devem ser dialogados com o RH.
+folga: ver com o gerente
+Obrigado: Disponha! Estou aqui para ajudar no que você necessita!
